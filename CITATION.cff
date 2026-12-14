@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Do Borra & Trottier's periodic spectral modulations show up again in independent spectra? A recheck of their stars in LAMOST DR10, DESI DR1 and repeat SDSS exposures"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-14
+version: "1.0"
+doi: "10.5281/zenodo.25212044"
+repository-code: "https://github.com/rpinho/borra-trottier-modulations-recheck-2026"
+keywords: [SETI, technosignatures, spectral modulation, LAMOST, SDSS, DESI, pre-registration, null result]

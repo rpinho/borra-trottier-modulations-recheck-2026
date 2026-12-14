@@ -1,5 +1,7 @@
 # Do Borra & Trottier's periodic spectral modulations show up again in independent spectra?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25212044.svg)](https://doi.org/10.5281/zenodo.25212044)
+
 The question: Borra & Trottier (2016, PASP 128, 114201) found a Fourier peak at a delay of about 1.6465e-12 s in the
 SDSS spectra of 234 F–K stars, out of 2.5 million, and listed ETI as one possible explanation. Do the same stars show
 the peak in other spectra of them: LAMOST DR10, DESI DR1, and other SDSS exposures?
