@@ -1,0 +1,57 @@
+{
+ "dropped": [
+  [
+   "3233-54891-0552",
+   "only 9 controls"
+  ]
+ ],
+ "A4_primary": {
+  "label": "DESI DR1, BT16 vs 20 S/N-matched same-subtype controls",
+  "n_stars": 26,
+  "n_controls": 506,
+  "mean_r": 0.4728,
+  "p_upper": 0.6759032409675904,
+  "p_lower": 0.3241067589324107,
+  "median_snr_bt": 2.558,
+  "median_snr_ctrl": 2.624,
+  "bt_gt5.5": 0,
+  "ctrl_gt5.5": 0
+ },
+ "power_intrinsic_0.003": {
+  "label": "power: BT16 x intrinsic 0.003, R=2000",
+  "n_stars": 26,
+  "n_controls": 506,
+  "mean_r": 0.5969,
+  "p_upper": 0.05105948940510595,
+  "p_lower": 0.9489505104948951,
+  "median_snr_bt": 2.716,
+  "median_snr_ctrl": 2.624,
+  "bt_gt5.5": 0,
+  "ctrl_gt5.5": 0
+ },
+ "power_intrinsic_0.005": {
+  "label": "power: BT16 x intrinsic 0.005, R=2000",
+  "n_stars": 26,
+  "n_controls": 506,
+  "mean_r": 0.7439,
+  "p_upper": 9.99990000099999e-06,
+  "p_lower": 1.0,
+  "median_snr_bt": 3.131,
+  "median_snr_ctrl": 2.624,
+  "bt_gt5.5": 1,
+  "ctrl_gt5.5": 0
+ },
+ "power_intrinsic_0.01": {
+  "label": "power: BT16 x intrinsic 0.01, R=2000",
+  "n_stars": 26,
+  "n_controls": 506,
+  "mean_r": 0.8865,
+  "p_upper": 9.99990000099999e-06,
+  "p_lower": 1.0,
+  "median_snr_bt": 5.036,
+  "median_snr_ctrl": 2.624,
+  "bt_gt5.5": 8,
+  "ctrl_gt5.5": 0
+ },
+ "decision_p_lt_0.01": false
+}

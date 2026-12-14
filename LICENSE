@@ -1,0 +1,9 @@
+Copyright (c) 2026 Ricardo Pinho
+
+The original code, text, figures and derived tables in this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Exceptions:
+- The spectra (downloaded by the fetch scripts, not included) are public data from LAMOST DR10 v2.0, SDSS DR17 and DESI DR1,
+  under their own data policies.
+- data/prior_art/bt16_tables1_2.csv transcribes the star lists in Tables 1-2 of Borra & Trottier (2016), PASP 128, 114201.

@@ -1,0 +1,38 @@
+{
+ "sdss_bt16_originals": {
+  "n": 228,
+  "median": 4.702,
+  "gt5": 81,
+  "gt5.5": 29,
+  "spearman_vs_bt16_quoted": 0.11383702668179843
+ },
+ "lamost_primary": {
+  "label": "lamost_primary_literal_variant",
+  "n_stars": 58,
+  "n_controls": 2900,
+  "mean_r": 0.3769,
+  "p_perm": 0.999440005599944,
+  "median_snr_bt": 1.723,
+  "median_snr_ctrl": 2.044,
+  "det_bt": 0,
+  "det_ctrl": 0,
+  "frac_det_bt": 0.0,
+  "frac_det_ctrl": 0.0,
+  "fisher_p": 1.0,
+  "decision_p_lt_0.001": false
+ },
+ "a5_bt_orig": {
+  "n": 54,
+  "mean_r": 0.8399,
+  "p_upper": 9.99990000099999e-06,
+  "median_snr": 4.499,
+  "gt5": 18
+ },
+ "a5_bt_rep": {
+  "n": 53,
+  "mean_r": 0.5761,
+  "p_upper": 0.04136958630413696,
+  "median_snr": 3.623,
+  "gt5": 1
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "lamost_0.005": {
+  "label": "LAMOST primary, intrinsic 0.005, R=1800",
+  "null_sd": 0.0383,
+  "threshold_p": 0.001,
+  "f=0.1": {
+   "mean_r": 0.414,
+   "power": 0.0
+  },
+  "f=0.2": {
+   "mean_r": 0.446,
+   "power": 0.0
+  },
+  "f=0.33": {
+   "mean_r": 0.489,
+   "power": 0.0
+  },
+  "f=0.5": {
+   "mean_r": 0.546,
+   "power": 0.007
+  },
+  "f=1.0": {
+   "mean_r": 0.709,
+   "power": 1.0
+  }
+ },
+ "lamost_0.01": {
+  "label": "LAMOST primary, intrinsic 0.01, R=1800",
+  "null_sd": 0.0386,
+  "threshold_p": 0.001,
+  "f=0.1": {
+   "mean_r": 0.438,
+   "power": 0.0
+  },
+  "f=0.2": {
+   "mean_r": 0.493,
+   "power": 0.0
+  },
+  "f=0.33": {
+   "mean_r": 0.567,
+   "power": 0.083
+  },
+  "f=0.5": {
+   "mean_r": 0.663,
+   "power": 0.843
+  },
+  "f=1.0": {
+   "mean_r": 0.943,
+   "power": 1.0
+  }
+ },
+ "a5_0.003": {
+  "label": "A5 repeats, intrinsic 0.003, R=2000",
+  "null_sd": 0.0437,
+  "threshold_p": 0.01,
+  "f=0.1": {
+   "mean_r": 0.556,
+   "power": 0.007
+  },
+  "f=0.2": {
+   "mean_r": 0.563,
+   "power": 0.067
+  },
+  "f=0.33": {
+   "mean_r": 0.572,
+   "power": 0.165
+  },
+  "f=0.5": {
+   "mean_r": 0.584,
+   "power": 0.289
+  },
+  "f=1.0": {
+   "mean_r": 0.619,
+   "power": 1.0
+  }
+ },
+ "a5_0.005": {
+  "label": "A5 repeats, intrinsic 0.005, R=2000",
+  "null_sd": 0.0442,
+  "threshold_p": 0.01,
+  "f=0.1": {
+   "mean_r": 0.57,
+   "power": 0.056
+  },
+  "f=0.2": {
+   "mean_r": 0.591,
+   "power": 0.325
+  },
+  "f=0.33": {
+   "mean_r": 0.617,
+   "power": 0.695
+  },
+  "f=0.5": {
+   "mean_r": 0.651,
+   "power": 0.94
+  },
+  "f=1.0": {
+   "mean_r": 0.753,
+   "power": 1.0
+  }
+ },
+ "a5_0.01": {
+  "label": "A5 repeats, intrinsic 0.01, R=2000",
+  "null_sd": 0.0437,
+  "threshold_p": 0.01,
+  "f=0.1": {
+   "mean_r": 0.59,
+   "power": 0.315
+  },
+  "f=0.2": {
+   "mean_r": 0.632,
+   "power": 0.855
+  },
+  "f=0.33": {
+   "mean_r": 0.685,
+   "power": 0.996
+  },
+  "f=0.5": {
+   "mean_r": 0.755,
+   "power": 1.0
+  },
+  "f=1.0": {
+   "mean_r": 0.962,
+   "power": 1.0
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "label": "power_obs_A0.002",
+ "n_stars": 58,
+ "n_controls": 2900,
+ "mean_r": 0.5931,
+ "p_perm": 0.008499915000849992,
+ "median_snr_bt": 2.228,
+ "median_snr_ctrl": 2.107,
+ "det_bt": 2,
+ "det_ctrl": 0,
+ "frac_det_bt": 0.034482758620689655,
+ "frac_det_ctrl": 0.0,
+ "fisher_p": 0.0003779665400147208,
+ "decision_p_lt_0.001": false
+}

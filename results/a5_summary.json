@@ -1,0 +1,80 @@
+{
+ "A5_primary_repeats": {
+  "label": "repeats, best snMedian per star",
+  "n_stars": 52,
+  "n_controls": 509,
+  "mean_r": 0.5491,
+  "p_upper": 0.13081869181308187,
+  "p_lower": 0.8694413055869441,
+  "median_snr_bt": 2.868,
+  "median_snr_ctrl": 2.757,
+  "bt_gt5": 0,
+  "bt_gt5.5": 0,
+  "ctrl_gt5": 0,
+  "ctrl_gt5.5": 0
+ },
+ "originals": {
+  "label": "BT16 original spectra (selection baseline)",
+  "n_stars": 54,
+  "n_controls": 530,
+  "mean_r": 0.8605,
+  "p_upper": 9.99990000099999e-06,
+  "p_lower": 1.0,
+  "median_snr_bt": 4.039,
+  "median_snr_ctrl": 2.867,
+  "bt_gt5": 3,
+  "bt_gt5.5": 0,
+  "ctrl_gt5": 1,
+  "ctrl_gt5.5": 0
+ },
+ "repeats_other_plate": {
+  "label": "repeats on a different plate",
+  "n_stars": 41,
+  "n_controls": 398,
+  "mean_r": 0.5744,
+  "p_upper": 0.06661933380666193,
+  "p_lower": 0.9334906650933491,
+  "median_snr_bt": 2.869,
+  "median_snr_ctrl": 2.713,
+  "bt_gt5": 0,
+  "bt_gt5.5": 0,
+  "ctrl_gt5": 0,
+  "ctrl_gt5.5": 0
+ },
+ "repeats_same_plate": {
+  "label": "repeats on the same plate, other MJD",
+  "n_stars": 12,
+  "n_controls": 119,
+  "mean_r": 0.4796,
+  "p_upper": 0.5876341236587634,
+  "p_lower": 0.4133258667413326,
+  "median_snr_bt": 2.946,
+  "median_snr_ctrl": 2.889,
+  "bt_gt5": 0,
+  "bt_gt5.5": 0,
+  "ctrl_gt5": 0,
+  "ctrl_gt5.5": 0
+ },
+ "repeats_all_spectra_upper_only": {
+  "label": "all repeat spectra (not independent within star)",
+  "n_stars": 83,
+  "n_controls": 776,
+  "mean_r": 0.54,
+  "p_upper": 0.12755872441275587,
+  "p_lower": 0.8724512754872451,
+  "median_snr_bt": 2.766,
+  "median_snr_ctrl": 2.69,
+  "bt_gt5": 0,
+  "bt_gt5.5": 0,
+  "ctrl_gt5": 0,
+  "ctrl_gt5.5": 0
+ },
+ "paired_orig_vs_repeat": {
+  "n": 53,
+  "median_orig": 3.989,
+  "median_rep": 2.867,
+  "wilcoxon_p_two_sided": 1.1683486049300831e-07,
+  "spearman": -0.09740364457345589
+ },
+ "decision_A5_p_lt_0.01": false
+}

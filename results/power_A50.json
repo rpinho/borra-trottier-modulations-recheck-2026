@@ -1,0 +1,15 @@
+{
+ "label": "power_A50",
+ "n_stars": 58,
+ "n_controls": 2900,
+ "mean_r": 0.9697,
+ "p_perm": 9.99990000099999e-06,
+ "median_snr_bt": 6.306,
+ "median_snr_ctrl": 2.107,
+ "det_bt": 34,
+ "det_ctrl": 0,
+ "frac_det_bt": 0.5862068965517241,
+ "frac_det_ctrl": 0.0,
+ "fisher_p": 4.438201893523656e-64,
+ "decision_p_lt_0.001": true
+}

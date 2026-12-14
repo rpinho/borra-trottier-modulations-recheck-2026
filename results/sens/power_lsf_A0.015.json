@@ -1,0 +1,15 @@
+{
+ "label": "power_lsf_A0.015",
+ "n_stars": 58,
+ "n_controls": 2900,
+ "mean_r": 0.9738,
+ "p_perm": 9.99990000099999e-06,
+ "median_snr_bt": 6.54,
+ "median_snr_ctrl": 2.107,
+ "det_bt": 36,
+ "det_ctrl": 0,
+ "frac_det_bt": 0.6206896551724138,
+ "frac_det_ctrl": 0.0,
+ "fisher_p": 2.866420812276917e-68,
+ "decision_p_lt_0.001": true
+}

@@ -1,0 +1,15 @@
+{
+ "label": "primary",
+ "n_stars": 58,
+ "n_controls": 2900,
+ "mean_r": 0.381,
+ "p_perm": 0.998960010399896,
+ "median_snr_bt": 1.77,
+ "median_snr_ctrl": 2.107,
+ "det_bt": 0,
+ "det_ctrl": 0,
+ "frac_det_bt": 0.0,
+ "frac_det_ctrl": 0.0,
+ "fisher_p": 1.0,
+ "decision_p_lt_0.001": false
+}
